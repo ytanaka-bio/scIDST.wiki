@@ -33,4 +33,5 @@ By comparing the distribution of individual cells across different patient/donor
 Appendix 5. Comparison of the batch effects by three dimension-reduced data: Seurat, autoencoder, and variational autoencoder (VAE). UMAP plots of individual cells from distinct patient/donor are shown.
 
 
-
+## Reference
+Please also see Supplemental Note in F. Wehbe, L. Adams, J. Babadoudou, S. Yuen, Y.-S. Kim and Y. Tanaka, Inferring Disease Progressive Stages in Single-Cell Transcriptomics Using Weakly-Supervised Deep Learning Approach, Genome Research (doi: 10.1101/gr.278812.123)
